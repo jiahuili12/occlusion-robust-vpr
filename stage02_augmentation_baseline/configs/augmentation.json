@@ -1,0 +1,8 @@
+{
+  "image_size": [320, 320],
+  "original_randaugment_ops": 3,
+  "extra_occlusion": {"probability": 0.5, "area_fraction": [0.05, 0.30], "aspect_ratio": [0.5, 2.0], "fill": 0.5},
+  "extra_blur": {"probability": 0.3, "kernel_size": 11, "sigma": [0.2, 2.0]},
+  "extra_brightness": {"probability": 0.5, "factor": [0.6, 1.4]},
+  "normalization": {"mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225]}
+}

@@ -1,0 +1,6 @@
+# Install torch/torchvision with setup.ps1 from the official CUDA wheel index.
+numpy==2.2.6
+Pillow==11.3.0
+requests==2.32.5
+tqdm==4.67.1
+pytest==8.4.2

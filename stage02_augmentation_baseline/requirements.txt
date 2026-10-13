@@ -1,0 +1,3 @@
+-r ../stage01_mixvpr_reproduction/requirements.txt
+pytorch-metric-learning==2.9.0
+matplotlib==3.10.1

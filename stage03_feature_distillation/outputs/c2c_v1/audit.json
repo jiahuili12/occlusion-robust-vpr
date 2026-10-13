@@ -1,0 +1,736 @@
+{
+  "status": "passed",
+  "audited_utc": "2026-10-12T19:01:07.976162+00:00",
+  "scope": "CPU artifact audit; hits independently reconstructed from stored top-10 indices and manifest ground truth; no network inference rerun or descriptor-level nearest-neighbour recomputation.",
+  "experiment_dir": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1",
+  "audit_source_sha256": "00e651de849f1a8d6fd3c00c0902c2b29cd24e410c828f4aa010151931a756db",
+  "development_evaluations": [
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\augmented_baseline",
+      "metrics_sha256": "5e0b51fb329f1631946b9b76d85b39d6fc58a63dabd9fd8a1c8a0f9c2dcdcdf4",
+      "predictions_sha256": "915dccacd41077baba05c4b717ff1a4f58359b7107ff53456e1bb516462fa481",
+      "prediction_rows": 5000,
+      "recall_percent": {
+        "clean": {
+          "R@1": 95.19999999999999,
+          "R@5": 97.39999999999999,
+          "R@10": 97.8
+        },
+        "occlusion_10": {
+          "R@1": 94.39999999999999,
+          "R@5": 97.6,
+          "R@10": 98.0
+        },
+        "occlusion_30": {
+          "R@1": 88.8,
+          "R@5": 94.19999999999999,
+          "R@10": 95.8
+        },
+        "occlusion_50": {
+          "R@1": 72.8,
+          "R@5": 87.6,
+          "R@10": 90.0
+        },
+        "blur_1": {
+          "R@1": 94.0,
+          "R@5": 97.39999999999999,
+          "R@10": 98.2
+        },
+        "blur_2": {
+          "R@1": 90.0,
+          "R@5": 95.39999999999999,
+          "R@10": 97.2
+        },
+        "blur_3": {
+          "R@1": 82.19999999999999,
+          "R@5": 91.4,
+          "R@10": 93.0
+        },
+        "brightness_050": {
+          "R@1": 94.6,
+          "R@5": 97.39999999999999,
+          "R@10": 97.8
+        },
+        "brightness_075": {
+          "R@1": 95.0,
+          "R@5": 97.2,
+          "R@10": 98.0
+        },
+        "brightness_125": {
+          "R@1": 95.39999999999999,
+          "R@5": 97.2,
+          "R@10": 97.39999999999999
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 89.68888888888888,
+        "R@5": 95.04444444444444,
+        "R@10": 96.15555555555555
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\lambda_0p1_seed190223",
+      "metrics_sha256": "5bf6d172e420a2c0e21a61509b0854e5e0a3f4e7e03fe4dbd1dcb6af9340db3c",
+      "predictions_sha256": "468be446ecbbe48e4ef8bc30506aa29e5feb6689e4ab8b096e189a30587b9708",
+      "prediction_rows": 5000,
+      "recall_percent": {
+        "clean": {
+          "R@1": 95.0,
+          "R@5": 97.39999999999999,
+          "R@10": 98.2
+        },
+        "occlusion_10": {
+          "R@1": 94.0,
+          "R@5": 97.39999999999999,
+          "R@10": 98.0
+        },
+        "occlusion_30": {
+          "R@1": 88.0,
+          "R@5": 94.0,
+          "R@10": 96.2
+        },
+        "occlusion_50": {
+          "R@1": 73.6,
+          "R@5": 87.0,
+          "R@10": 90.2
+        },
+        "blur_1": {
+          "R@1": 94.0,
+          "R@5": 97.39999999999999,
+          "R@10": 98.0
+        },
+        "blur_2": {
+          "R@1": 90.60000000000001,
+          "R@5": 96.0,
+          "R@10": 97.39999999999999
+        },
+        "blur_3": {
+          "R@1": 83.0,
+          "R@5": 91.4,
+          "R@10": 93.0
+        },
+        "brightness_050": {
+          "R@1": 94.6,
+          "R@5": 97.39999999999999,
+          "R@10": 97.8
+        },
+        "brightness_075": {
+          "R@1": 94.8,
+          "R@5": 97.2,
+          "R@10": 98.2
+        },
+        "brightness_125": {
+          "R@1": 95.0,
+          "R@5": 97.2,
+          "R@10": 97.39999999999999
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 89.73333333333333,
+        "R@5": 95.0,
+        "R@10": 96.24444444444444
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\lambda_0p5_seed190223",
+      "metrics_sha256": "0de633d6b9b59fa94d12b05e98b6cf4c7dd55d37e82c89261f0ae487b835ffc8",
+      "predictions_sha256": "17bbe68eb4126d769eb864cb07829bf7cf7316eed1c473248308bbd765036ebf",
+      "prediction_rows": 5000,
+      "recall_percent": {
+        "clean": {
+          "R@1": 95.19999999999999,
+          "R@5": 97.39999999999999,
+          "R@10": 98.0
+        },
+        "occlusion_10": {
+          "R@1": 93.8,
+          "R@5": 97.2,
+          "R@10": 97.6
+        },
+        "occlusion_30": {
+          "R@1": 87.4,
+          "R@5": 94.19999999999999,
+          "R@10": 96.0
+        },
+        "occlusion_50": {
+          "R@1": 73.4,
+          "R@5": 87.2,
+          "R@10": 90.8
+        },
+        "blur_1": {
+          "R@1": 93.8,
+          "R@5": 97.39999999999999,
+          "R@10": 98.0
+        },
+        "blur_2": {
+          "R@1": 90.8,
+          "R@5": 95.8,
+          "R@10": 97.39999999999999
+        },
+        "blur_3": {
+          "R@1": 84.0,
+          "R@5": 91.60000000000001,
+          "R@10": 93.8
+        },
+        "brightness_050": {
+          "R@1": 94.19999999999999,
+          "R@5": 97.39999999999999,
+          "R@10": 97.8
+        },
+        "brightness_075": {
+          "R@1": 94.8,
+          "R@5": 97.2,
+          "R@10": 98.2
+        },
+        "brightness_125": {
+          "R@1": 95.19999999999999,
+          "R@5": 97.2,
+          "R@10": 97.39999999999999
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 89.71111111111111,
+        "R@5": 95.02222222222223,
+        "R@10": 96.33333333333333
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\lambda_1_seed190223",
+      "metrics_sha256": "8188dd825006b88e964f71549d57195d91247eac84e94de66e49711dcbdf6cf3",
+      "predictions_sha256": "a592d66958207b1afa4610dec7ffd5115a291e95f9e248c544152c0fc8260fea",
+      "prediction_rows": 5000,
+      "recall_percent": {
+        "clean": {
+          "R@1": 95.19999999999999,
+          "R@5": 97.39999999999999,
+          "R@10": 98.0
+        },
+        "occlusion_10": {
+          "R@1": 94.0,
+          "R@5": 97.2,
+          "R@10": 97.8
+        },
+        "occlusion_30": {
+          "R@1": 87.2,
+          "R@5": 94.39999999999999,
+          "R@10": 95.8
+        },
+        "occlusion_50": {
+          "R@1": 73.6,
+          "R@5": 86.0,
+          "R@10": 90.60000000000001
+        },
+        "blur_1": {
+          "R@1": 93.8,
+          "R@5": 97.39999999999999,
+          "R@10": 98.0
+        },
+        "blur_2": {
+          "R@1": 91.0,
+          "R@5": 95.8,
+          "R@10": 97.2
+        },
+        "blur_3": {
+          "R@1": 85.8,
+          "R@5": 92.4,
+          "R@10": 94.8
+        },
+        "brightness_050": {
+          "R@1": 94.0,
+          "R@5": 97.2,
+          "R@10": 97.8
+        },
+        "brightness_075": {
+          "R@1": 94.8,
+          "R@5": 97.2,
+          "R@10": 98.0
+        },
+        "brightness_125": {
+          "R@1": 95.19999999999999,
+          "R@5": 97.2,
+          "R@10": 97.39999999999999
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 89.93333333333334,
+        "R@5": 94.97777777777777,
+        "R@10": 96.37777777777778
+      }
+    }
+  ],
+  "final_evaluations": [
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\evaluations\\distilled_seed190223",
+      "metrics_sha256": "14611d5f65d4c6b4ff6b8b4b7454fd1b5a8e5a326978f9e566b9698a237b057b",
+      "predictions_sha256": "81b9cd20470e8cef5569a094f4704046a5a1d5d43d02f31a4c72bbd1780ffc30",
+      "prediction_rows": 6070,
+      "recall_percent": {
+        "clean": {
+          "R@1": 84.1845140032949,
+          "R@5": 92.42174629324546,
+          "R@10": 94.2339373970346
+        },
+        "occlusion_10": {
+          "R@1": 82.20757825370676,
+          "R@5": 91.43327841845141,
+          "R@10": 93.73970345963755
+        },
+        "occlusion_30": {
+          "R@1": 78.08896210873147,
+          "R@5": 88.96210873146623,
+          "R@10": 91.43327841845141
+        },
+        "occlusion_50": {
+          "R@1": 68.69851729818781,
+          "R@5": 84.34925864909391,
+          "R@10": 89.12685337726523
+        },
+        "blur_1": {
+          "R@1": 81.71334431630972,
+          "R@5": 91.92751235584844,
+          "R@10": 93.90444810543657
+        },
+        "blur_2": {
+          "R@1": 73.80560131795717,
+          "R@5": 85.83196046128501,
+          "R@10": 88.46787479406919
+        },
+        "blur_3": {
+          "R@1": 61.44975288303131,
+          "R@5": 76.44151565074135,
+          "R@10": 83.69028006589787
+        },
+        "brightness_050": {
+          "R@1": 83.36079077429983,
+          "R@5": 92.58649093904448,
+          "R@10": 94.72817133443164
+        },
+        "brightness_075": {
+          "R@1": 84.01976935749587,
+          "R@5": 92.7512355848435,
+          "R@10": 95.05766062602964
+        },
+        "brightness_125": {
+          "R@1": 83.85502471169687,
+          "R@5": 92.09225700164745,
+          "R@10": 94.3986820428336
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 77.46659344682409,
+        "R@5": 88.48617975471353,
+        "R@10": 91.61632802489474
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage02_augmentation_baseline\\outputs\\controlled_v1\\evaluations\\extra_seed190223",
+      "metrics_sha256": "92f8617d55e810e42df9890cbba3f6b5ac1ce9e308d2e321e4385a76feb51f17",
+      "predictions_sha256": "0e2247c5a198a678d763533dff31fe6946f3a8fa1a1733fe7f64e1bc6e4f9c1d",
+      "prediction_rows": 6070,
+      "recall_percent": {
+        "clean": {
+          "R@1": 85.00823723228996,
+          "R@5": 93.24546952224053,
+          "R@10": 94.89291598023064
+        },
+        "occlusion_10": {
+          "R@1": 83.69028006589787,
+          "R@5": 92.58649093904448,
+          "R@10": 94.2339373970346
+        },
+        "occlusion_30": {
+          "R@1": 78.91268533772653,
+          "R@5": 90.28006589785832,
+          "R@10": 92.42174629324546
+        },
+        "occlusion_50": {
+          "R@1": 66.72158154859967,
+          "R@5": 85.667215815486,
+          "R@10": 88.79736408566721
+        },
+        "blur_1": {
+          "R@1": 83.52553542009885,
+          "R@5": 92.09225700164745,
+          "R@10": 94.06919275123559
+        },
+        "blur_2": {
+          "R@1": 73.64085667215815,
+          "R@5": 85.83196046128501,
+          "R@10": 90.11532125205932
+        },
+        "blur_3": {
+          "R@1": 59.14332784184514,
+          "R@5": 75.94728171334431,
+          "R@10": 80.56013179571664
+        },
+        "brightness_050": {
+          "R@1": 85.17298187808896,
+          "R@5": 93.08072487644151,
+          "R@10": 95.22240527182866
+        },
+        "brightness_075": {
+          "R@1": 84.51400329489292,
+          "R@5": 93.57495881383855,
+          "R@10": 95.05766062602964
+        },
+        "brightness_125": {
+          "R@1": 84.84349258649094,
+          "R@5": 93.24546952224053,
+          "R@10": 94.56342668863262
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 77.79608273842211,
+        "R@5": 89.14515833790958,
+        "R@10": 91.67124290682774
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\evaluations\\distilled_seed190224",
+      "metrics_sha256": "2a3df0df7c371d381dc68464a73fec729ec8a59dc5db228adb26c47364967a2d",
+      "predictions_sha256": "76fe1747835debc1b94c53cca49595a20e9411844d9ad23f51df6279c716b84f",
+      "prediction_rows": 6070,
+      "recall_percent": {
+        "clean": {
+          "R@1": 84.34925864909391,
+          "R@5": 92.42174629324546,
+          "R@10": 94.56342668863262
+        },
+        "occlusion_10": {
+          "R@1": 82.53706754530478,
+          "R@5": 91.26853377265239,
+          "R@10": 93.90444810543657
+        },
+        "occlusion_30": {
+          "R@1": 78.41845140032949,
+          "R@5": 88.96210873146623,
+          "R@10": 91.76276771004942
+        },
+        "occlusion_50": {
+          "R@1": 68.5337726523888,
+          "R@5": 84.1845140032949,
+          "R@10": 88.96210873146623
+        },
+        "blur_1": {
+          "R@1": 82.20757825370676,
+          "R@5": 91.76276771004942,
+          "R@10": 93.57495881383855
+        },
+        "blur_2": {
+          "R@1": 73.80560131795717,
+          "R@5": 85.667215815486,
+          "R@10": 88.6326194398682
+        },
+        "blur_3": {
+          "R@1": 62.108731466227354,
+          "R@5": 75.45304777594728,
+          "R@10": 82.8665568369028
+        },
+        "brightness_050": {
+          "R@1": 83.19604612850083,
+          "R@5": 92.25700164744646,
+          "R@10": 94.56342668863262
+        },
+        "brightness_075": {
+          "R@1": 84.34925864909391,
+          "R@5": 92.42174629324546,
+          "R@10": 94.56342668863262
+        },
+        "brightness_125": {
+          "R@1": 83.52553542009885,
+          "R@5": 91.76276771004942,
+          "R@10": 95.05766062602964
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 77.63133809262311,
+        "R@5": 88.19330038440417,
+        "R@10": 91.54310818231741
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage02_augmentation_baseline\\outputs\\controlled_v1\\evaluations\\extra_seed190224",
+      "metrics_sha256": "56f6ce3dddcd61817a9f22fc031ae2c103b6d38d9c8389ff58d0a27b147910de",
+      "predictions_sha256": "21538968f64752814438e24b73eb0cc5a16ce78fdfde3d2ced296c91e4af1f96",
+      "prediction_rows": 6070,
+      "recall_percent": {
+        "clean": {
+          "R@1": 85.17298187808896,
+          "R@5": 92.9159802306425,
+          "R@10": 94.89291598023064
+        },
+        "occlusion_10": {
+          "R@1": 83.36079077429983,
+          "R@5": 92.58649093904448,
+          "R@10": 94.06919275123559
+        },
+        "occlusion_30": {
+          "R@1": 79.24217462932455,
+          "R@5": 89.9505766062603,
+          "R@10": 92.42174629324546
+        },
+        "occlusion_50": {
+          "R@1": 66.88632619439868,
+          "R@5": 85.50247116968698,
+          "R@10": 89.29159802306425
+        },
+        "blur_1": {
+          "R@1": 83.19604612850083,
+          "R@5": 92.42174629324546,
+          "R@10": 94.06919275123559
+        },
+        "blur_2": {
+          "R@1": 73.64085667215815,
+          "R@5": 85.17298187808896,
+          "R@10": 89.62108731466228
+        },
+        "blur_3": {
+          "R@1": 59.80230642504119,
+          "R@5": 75.61779242174629,
+          "R@10": 80.88962108731467
+        },
+        "brightness_050": {
+          "R@1": 85.00823723228996,
+          "R@5": 93.08072487644151,
+          "R@10": 95.05766062602964
+        },
+        "brightness_075": {
+          "R@1": 85.00823723228996,
+          "R@5": 93.73970345963755,
+          "R@10": 95.05766062602964
+        },
+        "brightness_125": {
+          "R@1": 84.67874794069192,
+          "R@5": 93.08072487644151,
+          "R@10": 94.56342668863262
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 77.86930258099945,
+        "R@5": 89.01702361339923,
+        "R@10": 91.67124290682774
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\evaluations\\distilled_seed190225",
+      "metrics_sha256": "3fd916660ea6dd0f954bd24719adf84942cd8cab72f88e6935c4ce8f7cde44b4",
+      "predictions_sha256": "9ad30ab8e6d6af7962795c4ef9e62216ed9b6cad1500f6d689831b1de23218d6",
+      "prediction_rows": 6070,
+      "recall_percent": {
+        "clean": {
+          "R@1": 84.1845140032949,
+          "R@5": 92.58649093904448,
+          "R@10": 94.3986820428336
+        },
+        "occlusion_10": {
+          "R@1": 82.37232289950576,
+          "R@5": 91.59802306425041,
+          "R@10": 93.90444810543657
+        },
+        "occlusion_30": {
+          "R@1": 77.75947281713344,
+          "R@5": 88.79736408566721,
+          "R@10": 91.59802306425041
+        },
+        "occlusion_50": {
+          "R@1": 69.02800658978583,
+          "R@5": 84.67874794069192,
+          "R@10": 88.46787479406919
+        },
+        "blur_1": {
+          "R@1": 81.54859967051071,
+          "R@5": 91.10378912685337,
+          "R@10": 93.57495881383855
+        },
+        "blur_2": {
+          "R@1": 73.47611202635915,
+          "R@5": 85.83196046128501,
+          "R@10": 88.30313014827018
+        },
+        "blur_3": {
+          "R@1": 61.61449752883031,
+          "R@5": 76.27677100494233,
+          "R@10": 82.37232289950576
+        },
+        "brightness_050": {
+          "R@1": 83.03130148270182,
+          "R@5": 91.92751235584844,
+          "R@10": 94.72817133443164
+        },
+        "brightness_075": {
+          "R@1": 83.52553542009885,
+          "R@5": 92.09225700164745,
+          "R@10": 94.3986820428336
+        },
+        "brightness_125": {
+          "R@1": 83.03130148270182,
+          "R@5": 92.09225700164745,
+          "R@10": 94.3986820428336
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 77.26523887973642,
+        "R@5": 88.26652022698151,
+        "R@10": 91.30514369394106
+      }
+    },
+    {
+      "folder": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage02_augmentation_baseline\\outputs\\controlled_v1\\evaluations\\extra_seed190225",
+      "metrics_sha256": "6b245b2ec6806989c138f587ce9e3830c3af7d573ea4b17c2c9282b7a326cf06",
+      "predictions_sha256": "ab54f1b119c10166cc1e9f3b44b406ee9064c4ba0e21d5061e6f05a966c378f1",
+      "prediction_rows": 6070,
+      "recall_percent": {
+        "clean": {
+          "R@1": 85.17298187808896,
+          "R@5": 92.7512355848435,
+          "R@10": 94.89291598023064
+        },
+        "occlusion_10": {
+          "R@1": 83.03130148270182,
+          "R@5": 92.7512355848435,
+          "R@10": 94.3986820428336
+        },
+        "occlusion_30": {
+          "R@1": 79.24217462932455,
+          "R@5": 89.9505766062603,
+          "R@10": 92.42174629324546
+        },
+        "occlusion_50": {
+          "R@1": 67.71004942339374,
+          "R@5": 85.33772652388797,
+          "R@10": 88.79736408566721
+        },
+        "blur_1": {
+          "R@1": 82.8665568369028,
+          "R@5": 92.42174629324546,
+          "R@10": 93.90444810543657
+        },
+        "blur_2": {
+          "R@1": 73.64085667215815,
+          "R@5": 85.33772652388797,
+          "R@10": 89.78583196046128
+        },
+        "blur_3": {
+          "R@1": 59.80230642504119,
+          "R@5": 75.61779242174629,
+          "R@10": 80.88962108731467
+        },
+        "brightness_050": {
+          "R@1": 84.84349258649094,
+          "R@5": 92.7512355848435,
+          "R@10": 94.89291598023064
+        },
+        "brightness_075": {
+          "R@1": 84.67874794069192,
+          "R@5": 93.41021416803954,
+          "R@10": 95.05766062602964
+        },
+        "brightness_125": {
+          "R@1": 84.67874794069192,
+          "R@5": 92.58649093904448,
+          "R@10": 94.56342668863262
+        }
+      },
+      "macro_corrupted_recall_percent": {
+        "R@1": 77.83269265971079,
+        "R@5": 88.90719384953323,
+        "R@10": 91.63463298553907
+      }
+    }
+  ],
+  "prediction_rows_recomputed": 56420,
+  "training_runs": [
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\tuning\\lambda_0p1_seed190223\\last.ckpt",
+      "checkpoint_sha256": "6f66bca9c0d29dc1d217c25718603330770e1b614063312344b99f2e5b32df16",
+      "seed": 190223,
+      "lambda_distill": 0.1,
+      "steps": 1500,
+      "teacher_state_sha256": "4aa3f21348bfd95eda156d61ba6674cccbe47599c0582273f8425ab906973a08",
+      "config_sha256": "ea5c69b6d7ee84b71c6ee14775614d220c830356b03f57091719969bbf3961c1"
+    },
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\tuning\\lambda_0p5_seed190223\\last.ckpt",
+      "checkpoint_sha256": "b54ebd3d535ac0beba6d2d9911ad1fc7a068ccf8241792a9a0d055222998589b",
+      "seed": 190223,
+      "lambda_distill": 0.5,
+      "steps": 1500,
+      "teacher_state_sha256": "4aa3f21348bfd95eda156d61ba6674cccbe47599c0582273f8425ab906973a08",
+      "config_sha256": "9dbe32c2a90e92cb3ffedff811e8bd4f50314928ed41f7b3b4550a6e303d354f"
+    },
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\tuning\\lambda_1_seed190223\\last.ckpt",
+      "checkpoint_sha256": "e64b64cb96b4930dbf9bd860f21d2c8a301621e56bfdd868e587ea32e58431a3",
+      "seed": 190223,
+      "lambda_distill": 1.0,
+      "steps": 1500,
+      "teacher_state_sha256": "4aa3f21348bfd95eda156d61ba6674cccbe47599c0582273f8425ab906973a08",
+      "config_sha256": "b32f7f2f072bb5e97f23c082fd1e2e2b2d097bbe92a02a4fc36a7fdf1e6737b2"
+    },
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage02_augmentation_baseline\\outputs\\controlled_v1\\training\\extra_seed190223\\last.ckpt",
+      "checkpoint_sha256": "e308e818a41be5680154a25325f0b910d4be5b131c60aad766c4d20c81eb65a4",
+      "seed": 190223,
+      "lambda_distill": null,
+      "steps": 1500,
+      "teacher_state_sha256": null,
+      "config_sha256": "0a3278a5f792f058a8d937df58be0ebb16822ec3807470fa48ae5f4901eebcf8"
+    },
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\training\\lambda_1_seed190224\\last.ckpt",
+      "checkpoint_sha256": "9d34eb3aabc6deafd74c279f2772a5367408f2c9d6ad477a3629c6d4c2d81ad3",
+      "seed": 190224,
+      "lambda_distill": 1.0,
+      "steps": 1500,
+      "teacher_state_sha256": "4aa3f21348bfd95eda156d61ba6674cccbe47599c0582273f8425ab906973a08",
+      "config_sha256": "d11fdb1660ef511ef3c9b15a2f40c4aca9a4983e3c5c2fe4bb0aa5938f2dd80c"
+    },
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage02_augmentation_baseline\\outputs\\controlled_v1\\training\\extra_seed190224\\last.ckpt",
+      "checkpoint_sha256": "97367c3371f01d9f1dd398c8a02cd3bd56ceb6784330d520f2501665d141b0b7",
+      "seed": 190224,
+      "lambda_distill": null,
+      "steps": 1500,
+      "teacher_state_sha256": null,
+      "config_sha256": "5c5d9be0a08ffcc188f44ee0970a229834ed1588aaf33b328f729d585b0099ef"
+    },
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\training\\lambda_1_seed190225\\last.ckpt",
+      "checkpoint_sha256": "2a260979593773404f27abde1bc8ebdeede22830e490cc149bb4403ae0e0f3df",
+      "seed": 190225,
+      "lambda_distill": 1.0,
+      "steps": 1500,
+      "teacher_state_sha256": "4aa3f21348bfd95eda156d61ba6674cccbe47599c0582273f8425ab906973a08",
+      "config_sha256": "ddc19c31cb5a278f8937bea8d3ad9ca2d7d66e15bb0bbc5de1f69dbd8c2befdf"
+    },
+    {
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage02_augmentation_baseline\\outputs\\controlled_v1\\training\\extra_seed190225\\last.ckpt",
+      "checkpoint_sha256": "c2335535c940d366c754544d827fe272b98a6528b84ead8db34f24eb0d1da15b",
+      "seed": 190225,
+      "lambda_distill": null,
+      "steps": 1500,
+      "teacher_state_sha256": null,
+      "config_sha256": "1635f40ee3e0caafae36260d0a4d74a4dd593c9ed273e1e57a77dd0309aa63c2"
+    }
+  ],
+  "selection_recomputed": {
+    "lambda": 1.0,
+    "clean": 95.19999999999999,
+    "score": 89.93333333333334,
+    "eligible": true
+  },
+  "selection_precedes_all_stage3_sped_evaluations": true,
+  "comparison_mean_sd_paired_differences_recomputed": true,
+  "lambda_zero_full_budget": {
+    "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\checks\\lambda_zero\\last.ckpt",
+    "checkpoint_sha256": "dd2e28614f5eb725133e7e135cf01d731caa91035f3f72c2b6368420bd835953",
+    "seed": 190223,
+    "lambda_distill": 0.0,
+    "steps": 1500,
+    "teacher_state_sha256": null,
+    "config_sha256": "77a94783509a2880e4e473e0db39683cbe66d6137ea4b92289445b8e2e2a5c1f",
+    "exact_equal_state_tensors": 286
+  },
+  "export_equal_state_tensors": 286,
+  "teacher_required_for_export": false
+}

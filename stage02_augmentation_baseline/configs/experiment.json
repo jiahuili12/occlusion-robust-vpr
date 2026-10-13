@@ -1,0 +1,19 @@
+{
+  "experiment_id": "stage02_controlled_finetuning_v1",
+  "training_scope": "Balanced fixed subset of GSV-Cities, fine-tuning the released checkpoint; not full original-paper retraining",
+  "train_places": 4000,
+  "dev_places": 500,
+  "split_seed": 20261012,
+  "training_seeds": [190223, 190224, 190225],
+  "epochs": 3,
+  "places_per_batch": 8,
+  "images_per_place": 4,
+  "workers": 2,
+  "learning_rate": 0.0003,
+  "checkpoint_rule": "Fixed last training step, identical budget; no SPED model selection",
+  "evaluation_seed": 20261012,
+  "evaluation_protocol": "Full SPEDTEST clean reference gallery; clean and fixed corrupted queries shared across every run",
+  "training_variants": ["original", "extra"],
+  "batch_note": "8 places x4 images verified on RTX3070Ti8GB with real GSV smoke data; peak allocated VRAM about1.24GiB. Two loader workers also verified before main training.",
+  "hypothesis": "Targeted augmentation may reduce the Recall drop under corruption; no positive outcome is assumed."
+}

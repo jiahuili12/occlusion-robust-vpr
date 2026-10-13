@@ -1,0 +1,28 @@
+{
+  "experiment_id": "stage03_c2c_feature_distillation_v1",
+  "method": "frozen_official_teacher_to_corrupted_student_global_descriptor_cosine",
+  "train_places": 4000,
+  "dev_places": 500,
+  "epochs": 3,
+  "places_per_batch": 8,
+  "images_per_place": 4,
+  "learning_rate": 0.0003,
+  "workers": 2,
+  "warmup_steps": 50,
+  "tuning_seed": 190223,
+  "deployment_seed": 190223,
+  "training_seeds": [190223, 190224, 190225],
+  "lambda_candidates": [0.1, 0.5, 1.0],
+  "evaluation_seed": 20261012,
+  "selection": {
+    "primary": "highest mean Recall@1 over nine fixed corrupted GSV dev conditions",
+    "clean_floor_pp_below_augmented_baseline": 1.0,
+    "tie_break": "lower positive lambda",
+    "no_eligible_fallback": "highest clean Recall@1, then highest corrupted macro Recall@1, then lower lambda; record clean constraint failure"
+  },
+  "teacher_input": "same per-image base RandAugment as student, before extra brightness/blur/erasing; relatively clean, not unaugmented",
+  "student_input": "exact Stage 2 MatchedAugmentation extra",
+  "lambda_zero_check": "full 1500-step seed190223 state_dict equality with saved Stage 2 augmented baseline",
+  "selection_boundary": "All positive candidates selected on GSV dev only before any Stage 3 SPED score; Stage 2 SPED results are already known.",
+  "reuse_selected_tuning_run": true
+}

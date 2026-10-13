@@ -1,0 +1,59 @@
+{
+  "selected_lambda": 1.0,
+  "constraint_satisfied": true,
+  "selection_dataset": "GSV-Cities-continuation-dev-cross-date",
+  "frozen_utc": "2026-10-12T18:48:55.282673+00:00",
+  "criterion": {
+    "primary": "highest mean Recall@1 over nine fixed corrupted GSV dev conditions",
+    "clean_floor_pp_below_augmented_baseline": 1.0,
+    "tie_break": "lower positive lambda",
+    "no_eligible_fallback": "highest clean Recall@1, then highest corrupted macro Recall@1, then lower lambda; record clean constraint failure"
+  },
+  "clean_floor_percent": 94.19999999999999,
+  "config_sha256": "17c2bf4f07d95fb6bbb3c9cc91d3b031479a66f039da9b1eaec58eb04ab5aa46",
+  "dev_protocol_sha256": "cc56819ee223483d889a4e03a47de2b3ad03b45574dba4eb420bcb9898a1e6c1",
+  "baseline_dev": {
+    "metrics_path": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\augmented_baseline\\metrics.json",
+    "metrics_sha256": "5e0b51fb329f1631946b9b76d85b39d6fc58a63dabd9fd8a1c8a0f9c2dcdcdf4",
+    "clean_recall_percent": 95.19999999999999,
+    "macro_corrupted_recall_percent": 89.68888888888888
+  },
+  "candidates": [
+    {
+      "lambda": 0.1,
+      "eligible": true,
+      "clean_recall_percent": 95.0,
+      "macro_corrupted_recall_percent": 89.73333333333333,
+      "metrics_path": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\lambda_0p1_seed190223\\metrics.json",
+      "metrics_sha256": "5bf6d172e420a2c0e21a61509b0854e5e0a3f4e7e03fe4dbd1dcb6af9340db3c",
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\tuning\\lambda_0p1_seed190223\\last.ckpt",
+      "checkpoint_sha256": "6f66bca9c0d29dc1d217c25718603330770e1b614063312344b99f2e5b32df16"
+    },
+    {
+      "lambda": 0.5,
+      "eligible": true,
+      "clean_recall_percent": 95.19999999999999,
+      "macro_corrupted_recall_percent": 89.71111111111112,
+      "metrics_path": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\lambda_0p5_seed190223\\metrics.json",
+      "metrics_sha256": "0de633d6b9b59fa94d12b05e98b6cf4c7dd55d37e82c89261f0ae487b835ffc8",
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\tuning\\lambda_0p5_seed190223\\last.ckpt",
+      "checkpoint_sha256": "b54ebd3d535ac0beba6d2d9911ad1fc7a068ccf8241792a9a0d055222998589b"
+    },
+    {
+      "lambda": 1.0,
+      "eligible": true,
+      "clean_recall_percent": 95.19999999999999,
+      "macro_corrupted_recall_percent": 89.93333333333334,
+      "metrics_path": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\dev\\lambda_1_seed190223\\metrics.json",
+      "metrics_sha256": "8188dd825006b88e964f71549d57195d91247eac84e94de66e49711dcbdf6cf3",
+      "checkpoint": "C:\\Users\\Jiahui\\Desktop\\Occlusion-Robust Visual Place Recognition\\stage03_feature_distillation\\outputs\\c2c_v1\\tuning\\lambda_1_seed190223\\last.ckpt",
+      "checkpoint_sha256": "e64b64cb96b4930dbf9bd860f21d2c8a301621e56bfdd868e587ea32e58431a3"
+    }
+  ],
+  "tuning_compute": {
+    "candidate_runs": 3,
+    "steps_each": 1500,
+    "seed": 190223
+  },
+  "test_boundary": "Stage3 SPED evaluation occurs only after this decision; known Stage2 SPED scores are not used in the selection rule."
+}

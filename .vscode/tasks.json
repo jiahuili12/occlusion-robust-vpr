@@ -1,0 +1,182 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Stage 01: check GPU environment",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "doctor.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage01_mixvpr_reproduction"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage 01: download and verify assets",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "download_assets.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage01_mixvpr_reproduction"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage 01: evaluate full SPEDTEST",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "evaluate.py",
+        "--dataset",
+        "sped",
+        "--batch-size",
+        "16",
+        "--interpolation",
+        "bilinear"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage01_mixvpr_reproduction"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage 01: run evaluation correctness tests",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage01_mixvpr_reproduction"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage 02: preview augmentations",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "preview_augmentations.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage02_augmentation_baseline"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage 02: complete experiment",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "run_experiment.py",
+        "--download"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage02_augmentation_baseline"
+      },
+      "presentation": {
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage 02: evaluation only",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "run_experiment.py",
+        "--evaluation-only"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage02_augmentation_baseline"
+      },
+      "presentation": {
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Stage 03: complete distillation experiment",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "run_experiment.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage03_feature_distillation"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Stage 03: evaluate selected students",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "run_experiment.py",
+        "--evaluation-only"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage03_feature_distillation"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Stage 03: preview teacher student pairs",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "preview_pairs.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/stage03_feature_distillation"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Project: refresh descriptions and results",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "refresh_documentation.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

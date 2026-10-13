@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-10-12T08:36:02.620241+00:00",
+  "dataset": "SPEDTEST",
+  "evaluation_type": "official_pretrained_checkpoint_reproduction_no_training",
+  "reference_count": 607,
+  "query_count": 607,
+  "descriptor_dimensions": 4096,
+  "protocol": "Official SPEDTEST reference/query pairs; identical filename identifies the same camera/place. One positive per query, full reference gallery, no training on this benchmark.",
+  "interpolation": "bilinear",
+  "precision": "float32",
+  "recall_percent": {
+    "R@1": 84.67874794069192,
+    "R@5": 92.25700164744646,
+    "R@10": 94.72817133443164
+  },
+  "correct_query_counts": {
+    "R@1": 514,
+    "R@5": 560,
+    "R@10": 575
+  },
+  "paper_reference": {
+    "R@1": 85.2,
+    "R@5": 92.1,
+    "R@10": 94.6
+  },
+  "reference_source": "https://arxiv.org/html/2303.02190v1",
+  "checkpoint_sha256": "97528606773e9920e93ca4d211daeabf1c7312480f38b45379ee5551a1b4dd24",
+  "upstream_commit": "4043915cef24818003ece1a8112bc8a24e69abe0",
+  "upstream_model_source_sha256": {
+    "models/backbones/resnet.py": "fee8f50ef69ff046d4c30901a5c0cd32db6eb5324ec27220ae68042c60cbe1f3",
+    "models/aggregators/mixvpr.py": "91550d886c1a258f9782d76309c8e4ba8f99e27b9c853c1268148b32709484d2"
+  },
+  "ground_truth_sha256": "4f0f52f2bdaa250597d8f1ba92edcb38ffb1ec3b354d343cea8452bc569134e2",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "python": "3.12.14",
+  "batch_size": 16,
+  "workers": 0,
+  "reference_extraction_seconds": 3.1074751999694854,
+  "query_extraction_seconds": 2.3534059000667185,
+  "search_seconds": 0.19153449987061322,
+  "timing_note": "Extraction includes image loading, transfer and inference; not a latency benchmark. None means cache reuse."
+}

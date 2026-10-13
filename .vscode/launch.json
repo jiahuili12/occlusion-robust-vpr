@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Stage 01: MixVPR SPEDTEST",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/stage01_mixvpr_reproduction/evaluate.py",
+      "cwd": "${workspaceFolder}/stage01_mixvpr_reproduction",
+      "args": [
+        "--dataset",
+        "sped",
+        "--batch-size",
+        "16"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe"
+    }
+  ]
+}
