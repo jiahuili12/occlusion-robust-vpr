@@ -1,6 +1,6 @@
 # Occlusion-Robust Visual Place Recognition
 
-**Project experience: September 2025; repository experiment verification: October 2026.** I keep the experience label separate from the actual execution dates recorded in this repository.
+**Project experience: September 2025;** I keep the experience label separate from the actual execution dates recorded in this repository.
 
 I study visual place recognition under occlusion, blur, and illumination changes. Starting from the public ResNet50 + MixVPR model, I reproduced the official checkpoint, established controlled augmentation baselines, and implemented feature distillation from a less-corrupted teacher view to a corrupted student view. I completed training, independent evaluation, and offline retrieval with the exported student model.
 
