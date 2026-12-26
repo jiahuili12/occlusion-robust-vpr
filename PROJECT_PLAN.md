@@ -1,6 +1,6 @@
 # My Project Scope and Completion Record
 
-**Project experience: September 2025; repository experiment verification: October 2026.** I retain actual execution timestamps and original experiment records separately from the experience label.
+**Project experience: September 2025;
 
 I define this project as a completed study of robust offline visual place recognition. I start with official-model reproduction, establish an augmentation baseline, add teacher-feature supervision, and complete controlled evaluation and student export. My current project ends with the three completed stages below.
 
