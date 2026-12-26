@@ -1,7 +1,5 @@
 # My Results: Occlusion-Robust Visual Place Recognition
 
-Project experience: September 2025; repository experiment verification: October 2026. I use the experience date as an archival label, separately from the dates of the recorded experiments. The experiment artifacts in this report are dated 2026-10-12; the Stage 2 and Stage 3 audit timestamps are 2026-10-12T17:40:49.105249+00:00 and 2026-10-12T19:01:07.976162+00:00, respectively. I preserve the original timestamps in JSON records, logs, and model files, and do not backdate these verified measurements to the experience month.
-
 ## My Main Result
 
 **I combined additional data augmentation with feature distillation, increasing Recall@1 under 50% synthetic occlusion on SPEDTEST from 59.97% for the original-recipe control A to 68.75% for C, an improvement of +8.79 percentage points.**
