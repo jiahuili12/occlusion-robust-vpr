@@ -2,7 +2,7 @@
 
 **Project experience: September 2025;
 
-I study visual place recognition under occlusion, blur, and illumination changes. Starting from the public ResNet50 + MixVPR model, I reproduced the official checkpoint, established controlled augmentation baselines, and implemented feature distillation from a less-corrupted teacher view to a corrupted student view. I completed training, independent evaluation, and offline retrieval with the exported student model.
+I study visual place recognition under occlusion, blur, and illumination changes. Starting from the ResNet50 + MixVPR model, I established controlled augmentation baselines, and implemented feature distillation from a less-corrupted teacher view to a corrupted student view. I completed training, independent evaluation, and offline retrieval with the exported student model.
 
 **My main result: combining additional data augmentation with feature distillation increased Recall@1 under 50% synthetic occlusion on SPEDTEST from 59.97% for the original-recipe fine-tuning control to 68.75%, a gain of 8.79 percentage points.** I compare means across three training seeds and compute differences from unrounded metrics. This gain measures the combined method.
 
