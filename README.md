@@ -8,7 +8,7 @@ I study visual place recognition under occlusion, blur, and illumination changes
 
 ## My Method and Controls
 
-I initialize all three arms from the same official weights and match the training data, sampling, and optimizer-step budget for each final model:
+I initialize all three arms from the same weights and match the training data, sampling, and optimizer-step budget for each final model:
 
 | Arm | Training input I use | Objective I optimize |
 |---|---|---|
