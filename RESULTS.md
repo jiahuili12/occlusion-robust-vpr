@@ -30,7 +30,7 @@ I use C−B to isolate the incremental effect of distillation beyond the augment
 
 I evaluated all ten conditions on SPEDTEST using 607 clean reference images and 607 query images per condition, with a shared fixed corruption manifest. These image-retrieval experiments do not establish real-robot navigation, probability calibration, or universal robustness. My completed project scope ends at Stage 3.
 
-I selected the distillation weight λ=1 on a separate GSV cross-date development retrieval set and froze the selection at `2026-10-12T18:48:55.282673+00:00`, before the final Stage 3 SPED evaluations. I had already observed Stage 2 SPED results. Development places were excluded from this continued training, but were not necessarily excluded from official pretraining. The teacher input retains the base RandAugment transformation, so the teacher view in clean-to-corrupted distillation is not entirely uncorrupted.
+I selected the distillation weight λ=1 on a separate GSV cross-date development retrieval set, before the final Stage 3 SPED evaluations. I had already observed Stage 2 SPED results. Development places were excluded from this continued training, but were not necessarily excluded from official pretraining. The teacher input retains the base RandAugment transformation, so the teacher view in clean-to-corrupted distillation is not entirely uncorrupted.
 
 I checked the passed Stage 2 and Stage 3 audits, their shared `evaluation_manifest_sha256`, and the hash and freeze time of the Stage 3 selection file. The audits verify stored retrieval results against ground truth; they do not rerun network inference.
 
