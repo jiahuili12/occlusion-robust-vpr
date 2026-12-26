@@ -52,8 +52,7 @@ I verified that the full-budget λ=0 control reproduces arm B's training behavio
 
 ## Running and Sharing My Work
 
-I provide a project-local `.venv` setup and VS Code tasks. Existing results can be read without retraining; [my run guide](RUN_GUIDE.md) explains setup, reproduction, and document refresh. The `Project: refresh descriptions and results` task rebuilds the first-person summary and HTML presentation from the saved artifacts.
-
+I provide a project-local `.venv` setup and VS Code tasks. Existing results can be read without retraining; [my run guide](RUN_GUIDE.md) explains setup, reproduction, and document refresh.
 I keep selected small reports in the repository. Datasets, model weights, feature arrays, and `.venv` remain local. A fresh checkout is sufficient to read the published summaries, but evaluation and audit commands require the complete local artifacts. See the [GitHub publishing guide](GITHUB_GUIDE.md) for the publication layout and exclusions.
 
 I build on the public [MixVPR](https://github.com/amaralibey/MixVPR) architecture and weights and use [GSV-Cities](https://github.com/amaralibey/gsv-cities) and SPEDTEST data. My work focuses on controlled experiments, corruption training, paired-feature constraints, evaluation, and reproducibility tools. I credit the original model and dataset authors in each stage's `SOURCES.md`.
