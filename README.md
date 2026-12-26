@@ -43,7 +43,6 @@ Under 50% occlusion, I observe an additional 1.65 pp improvement over B; the nin
 | [Stage 2](stage02_augmentation_baseline/README.md) | I established fixed data splits and a controlled comparison of the original recipe with additional augmentation. | [Results](stage02_augmentation_baseline/RESULTS.md) |
 | [Stage 3](stage03_feature_distillation/README.md) | I implemented paired-view distillation, development-set selection, three-seed evaluation, and student export. | [Results](stage03_feature_distillation/RESULTS.md) |
 
-I define the completed project by these three stages. Hard-negative analysis, prediction-risk calibration, and real-robot navigation are outside this scope, as recorded in [my project scope and completion record](PROJECT_PLAN.md).
 
 ## My Data and Verification
 
